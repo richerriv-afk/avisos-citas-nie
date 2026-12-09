@@ -1,5 +1,5 @@
 
-name: Avisos citas NIE
+name: nie
 
 on:
   schedule:
